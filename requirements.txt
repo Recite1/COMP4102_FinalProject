@@ -1,0 +1,7 @@
+# Install PyTorch first (see README.md), then: pip install -r requirements.txt
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.4.219
+opencv-python==5.1.0.95
+numpy==2.5.4
+pillow==13.0.0

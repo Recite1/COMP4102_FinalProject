@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+.cache/
+.local-config/
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.DS_Store
+
+# DINOv2 crop classifier (88 MB), downloaded separately; see README
+models/dinov2-crop-classifier.pt
